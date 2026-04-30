@@ -5,6 +5,7 @@ import time
 from app.integrations.amazon_integration import AmazonIntegration
 from app.integrations.backmarket_scraper import BackMarketScraper
 from app.integrations.base_integration import PriceSampleData
+from app.integrations.craigslist_scraper import CraigslistScraper
 from app.integrations.ebay_integration import EbayIntegration
 from app.integrations.swappa_scraper import SwappaScraper
 from app.services.sse_publisher import publish
@@ -16,6 +17,7 @@ INTEGRATIONS = {
     "amazon": AmazonIntegration,
     "swappa": SwappaScraper,
     "backmarket": BackMarketScraper,
+    "craigslist": CraigslistScraper,
 }
 
 

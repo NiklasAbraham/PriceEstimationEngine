@@ -7,7 +7,7 @@ from app.forecasting.trend import forecast_90_days
 from app.integrations.base_integration import PriceSampleData
 from app.services.sse_publisher import publish
 
-SOURCE_WEIGHTS = {"ebay": 1.0, "swappa": 0.8, "backmarket": 0.7, "amazon": 0.6}
+SOURCE_WEIGHTS = {"ebay": 1.0, "swappa": 0.8, "backmarket": 0.7, "amazon": 0.6, "craigslist": 0.5}
 
 
 def run(run_id: str, profile: dict, samples: list[PriceSampleData]) -> dict:
